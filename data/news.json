@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+   "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+   "source": "Hacker News",
+   "date": "2026-11-28T17:53:02Z"
+  },
+  {
+   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "source": "TechCrunch AI",
+   "date": "2026-11-28T17:46:47+00:00"
+  },
+  {
+   "title": "If AI takes every job who will buy things?",
+   "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+   "source": "Hacker News",
+   "date": "2026-11-28T16:09:11Z"
+  },
+  {
+   "title": "Physics Breakthrough Simulator",
+   "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+   "source": "Hacker News",
+   "date": "2026-11-28T14:52:45Z"
+  },
+  {
+   "title": "AI Isn't That Dangerous",
+   "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+   "source": "Hacker News",
+   "date": "2026-11-28T14:42:41Z"
+  },
+  {
+   "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+   "url": "https://github.com/RiccardoSottini/AffrescoUI",
+   "source": "Hacker News",
+   "date": "2026-11-28T14:09:39Z"
+  },
+  {
+   "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+   "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+   "source": "Hacker News",
+   "date": "2026-11-28T14:06:19Z"
+  },
+  {
+   "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+   "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "source": "TechCrunch AI",
+   "date": "2026-11-28T14:00:00+00:00"
+  },
+  {
+   "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+   "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+   "source": "The Verge AI",
+   "date": "2026-11-28T13:54:58-05:00"
+  },
+  {
+   "title": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
+   "url": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
+   "source": "MarkTechPost",
+   "date": "2026-11-28T09:45:33+00:00"
+  },
+  {
    "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
    "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
    "source": "Hacker News",
@@ -199,12 +259,6 @@
    "date": "2026-11-25T20:03:27+00:00"
   },
   {
-   "title": "Spending 35B Opus 5.5 Tokens to Write a Symphony",
-   "url": "https://danprice.ai/blog/opus-symphony",
-   "source": "Hacker News",
-   "date": "2026-11-25T19:57:08Z"
-  },
-  {
    "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
    "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
    "source": "TechCrunch AI",
@@ -235,12 +289,6 @@
    "date": "2026-11-25T17:35:58+00:00"
   },
   {
-   "title": "New York bans AI toys, including those using internet to talk to children",
-   "url": "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys",
-   "source": "Hacker News",
-   "date": "2026-11-25T17:27:05Z"
-  },
-  {
    "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
    "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
    "source": "The Verge AI",
@@ -257,12 +305,6 @@
    "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
    "source": "TechCrunch AI",
    "date": "2026-11-25T14:10:18+00:00"
-  },
-  {
-   "title": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-   "url": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-   "source": "TechCrunch AI",
-   "date": "2026-11-25T13:00:00+00:00"
   },
   {
    "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
@@ -307,12 +349,6 @@
    "date": "2026-11-25T05:42:05+00:00"
   },
   {
-   "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
-   "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-   "source": "TechCrunch AI",
-   "date": "2026-11-25T00:12:02+00:00"
-  },
-  {
    "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
    "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
    "source": "Hugging Face",
@@ -353,12 +389,6 @@
    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
    "source": "OpenAI",
    "date": "2026-11-24T13:00:00+00:00"
-  },
-  {
-   "title": "Tidal will start banning AI-generated music next month",
-   "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-   "source": "The Verge AI",
-   "date": "2026-11-24T12:17:09-05:00"
   },
   {
    "title": "Searching for distant planets with Astra",
@@ -433,12 +463,6 @@
    "date": "2026-11-23T10:40:16+00:00"
   },
   {
-   "title": "Architect Labs Unveils Frostbite, an Interaction Net CPU Designed by AI",
-   "url": "https://www.marktechpost.com/2026/11/23/architect-labs-frostbite-ai-designed-cpu-interaction-nets/",
-   "source": "MarkTechPost",
-   "date": "2026-11-23T10:05:47+00:00"
-  },
-  {
    "title": "Connected intelligence for in-house legal",
    "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
    "source": "OpenAI",
@@ -455,30 +479,6 @@
    "url": "https://huggingface.co/blog/agentic-evals",
    "source": "Hugging Face",
    "date": "2026-11-23T00:00:00+00:00"
-  },
-  {
-   "title": "Meta ads is now available in AWS Quick",
-   "url": "https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/",
-   "source": "AWS ML Blog",
-   "date": "2026-11-22T01:59:13+00:00"
-  },
-  {
-   "title": "Perplexity and Intelligence",
-   "url": "https://openai.com/index/perplexity-and-intelligence",
-   "source": "OpenAI",
-   "date": "2026-11-22T00:00:00+00:00"
-  },
-  {
-   "title": "New in AWS Quick: More capable flows, an updated web experience, and agents that work together",
-   "url": "https://aws.amazon.com/blogs/machine-learning/new-in-aws-quick-more-capable-flows-an-updated-web-experience-and-agents-that-work-together/",
-   "source": "AWS ML Blog",
-   "date": "2026-11-21T01:06:42+00:00"
-  },
-  {
-   "title": "Cut self-hosted LLM cost and latency with the distributed KV caching agent skill",
-   "url": "https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill/",
-   "source": "AWS ML Blog",
-   "date": "2026-11-21T00:14:26+00:00"
   }
  ],
  "papers": [
@@ -627,5 +627,5 @@
    "date": "2026-11-27T00:00:00-05:00"
   }
  ],
- "updated": "2026-11-28T07:41:28.446573+00:00"
+ "updated": "2026-11-28T19:57:17.979580+00:00"
 }
