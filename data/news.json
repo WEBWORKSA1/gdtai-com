@@ -1,10 +1,28 @@
 {
  "items": [
   {
-   "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-   "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+   "title": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+   "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+   "source": "MarkTechPost",
+   "date": "2026-11-29T05:22:39+00:00"
+  },
+  {
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "source": "TechCrunch AI",
+   "date": "2026-11-28T20:45:00+00:00"
+  },
+  {
+   "title": "Show HN: I made a tiny live replica of SFO",
+   "url": "https://tinysfo.com/",
    "source": "Hacker News",
-   "date": "2026-11-28T17:53:02Z"
+   "date": "2026-11-28T20:19:37Z"
+  },
+  {
+   "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+   "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+   "source": "Hacker News",
+   "date": "2026-11-28T20:10:36Z"
   },
   {
    "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
@@ -217,12 +235,6 @@
    "date": "2026-11-26T09:44:23Z"
   },
   {
-   "title": "Moat: OpenRouter replacement",
-   "url": "https://commandcode.ai/moat",
-   "source": "Hacker News",
-   "date": "2026-11-26T06:32:48Z"
-  },
-  {
    "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
    "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
    "source": "Hugging Face",
@@ -245,12 +257,6 @@
    "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
    "source": "TechCrunch AI",
    "date": "2026-11-25T22:44:32+00:00"
-  },
-  {
-   "title": "The New York Times warns photographers not to update Photoshop over AI features",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-   "source": "Hacker News",
-   "date": "2026-11-25T21:18:02Z"
   },
   {
    "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
@@ -299,12 +305,6 @@
    "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
    "source": "TechCrunch AI",
    "date": "2026-11-25T15:41:43+00:00"
-  },
-  {
-   "title": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-   "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-   "source": "TechCrunch AI",
-   "date": "2026-11-25T14:10:18+00:00"
   },
   {
    "title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
@@ -385,6 +385,12 @@
    "date": "2026-11-24T13:15:00-05:00"
   },
   {
+   "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+   "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+   "source": "Google DeepMind",
+   "date": "2026-11-24T13:07:53+00:00"
+  },
+  {
    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
    "source": "OpenAI",
@@ -457,10 +463,10 @@
    "date": "2026-11-23T17:00:00+00:00"
   },
   {
-   "title": "27 Cybersecurity Terms to Prepare You for the Age of AI",
-   "url": "https://www.marktechpost.com/2026/11/23/27-ai-cybersecurity-terms/",
-   "source": "MarkTechPost",
-   "date": "2026-11-23T10:40:16+00:00"
+   "title": "Finding faster quantum algorithms with agents and formal verification",
+   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+   "source": "Google DeepMind",
+   "date": "2026-11-23T16:59:40+00:00"
   },
   {
    "title": "Connected intelligence for in-house legal",
@@ -473,12 +479,6 @@
    "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
    "source": "OpenAI",
    "date": "2026-11-23T08:00:00+00:00"
-  },
-  {
-   "title": "How to build and maintain an agentic evaluation",
-   "url": "https://huggingface.co/blog/agentic-evals",
-   "source": "Hugging Face",
-   "date": "2026-11-23T00:00:00+00:00"
   }
  ],
  "papers": [
@@ -627,5 +627,5 @@
    "date": "2026-11-27T00:00:00-05:00"
   }
  ],
- "updated": "2026-11-28T19:57:17.979580+00:00"
+ "updated": "2026-11-29T07:19:08.522683+00:00"
 }
