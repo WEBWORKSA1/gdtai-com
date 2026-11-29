@@ -3,143 +3,143 @@
   {
    "name": "KKKKhazix/agent-autoloop",
    "url": "https://github.com/KKKKhazix/agent-autoloop",
-   "stars": 6798,
+   "stars": 6836,
    "lang": "TypeScript",
    "desc": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。"
   },
   {
    "name": "expo/exact",
    "url": "https://github.com/expo/exact",
-   "stars": 5291,
+   "stars": 5330,
    "lang": "Rust",
    "desc": "Agent Native, Rust based, high performance way to build apps on web, iOS, macOS, Android, Linux and other platforms."
   },
   {
    "name": "EL4CTEO/fast-anything",
    "url": "https://github.com/EL4CTEO/fast-anything",
-   "stars": 4756,
+   "stars": 4876,
    "lang": "Rust",
    "desc": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#"
   },
   {
    "name": "alesha-pro/llm.asm",
    "url": "https://github.com/alesha-pro/llm.asm",
-   "stars": 3202,
+   "stars": 3611,
    "lang": "Assembly",
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies."
   },
   {
    "name": "nexu-io/opengame",
    "url": "https://github.com/nexu-io/opengame",
-   "stars": 3107,
+   "stars": 3475,
    "lang": "TypeScript",
    "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish"
   },
   {
    "name": "sybil-solutions/inference-optimisation-skill",
    "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
-   "stars": 2933,
+   "stars": 2965,
    "lang": "Python",
    "desc": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization"
   },
   {
    "name": "pierridotite/mobile-agent-testers",
    "url": "https://github.com/pierridotite/mobile-agent-testers",
-   "stars": 2744,
+   "stars": 2807,
    "lang": "Python",
    "desc": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bu"
   },
   {
-   "name": "Sandflow-ai/sand3d",
-   "url": "https://github.com/Sandflow-ai/sand3d",
-   "stars": 2393,
-   "lang": "HTML",
-   "desc": "3D modeling in Python, built for LLMs."
-  },
-  {
    "name": "opensetlabs/openset-llm",
    "url": "https://github.com/opensetlabs/openset-llm",
-   "stars": 2362,
+   "stars": 2535,
    "lang": "Python",
    "desc": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server."
   },
   {
+   "name": "Sandflow-ai/sand3d",
+   "url": "https://github.com/Sandflow-ai/sand3d",
+   "stars": 2396,
+   "lang": "HTML",
+   "desc": "3D modeling in Python, built for LLMs."
+  },
+  {
    "name": "JosssphZhou/poki",
    "url": "https://github.com/JosssphZhou/poki",
-   "stars": 2236,
+   "stars": 2299,
    "lang": "Swift",
    "desc": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account."
   },
   {
-   "name": "agentes-chat/agentes-chat",
-   "url": "https://github.com/agentes-chat/agentes-chat",
-   "stars": 2106,
-   "lang": "TypeScript",
-   "desc": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and "
-  },
-  {
    "name": "DeadInternetStudios/100x-engineer-skill",
    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-   "stars": 1918,
+   "stars": 2249,
    "lang": "JavaScript",
    "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code"
   },
   {
+   "name": "agentes-chat/agentes-chat",
+   "url": "https://github.com/agentes-chat/agentes-chat",
+   "stars": 2113,
+   "lang": "TypeScript",
+   "desc": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and "
+  },
+  {
    "name": "voyager-so/vork",
    "url": "https://github.com/voyager-so/vork",
-   "stars": 1778,
+   "stars": 1788,
    "lang": "Rust",
    "desc": "Headless 3D, VFX, and motion graphics engine for agents"
   },
   {
    "name": "kubai087/kubai-icons",
    "url": "https://github.com/kubai087/kubai-icons",
-   "stars": 1450,
+   "stars": 1469,
    "lang": "JavaScript",
    "desc": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 2,600+ open-source icons for React, Vue and SVG, and a website to browse th"
   },
   {
    "name": "Minglink/dsh-jailbreak-workflow",
    "url": "https://github.com/Minglink/dsh-jailbreak-workflow",
-   "stars": 1299,
+   "stars": 1310,
    "lang": "TypeScript",
    "desc": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness (dsh-workflow-lite 0.11.0): canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research."
   },
   {
    "name": "alexeyw/lot-map",
    "url": "https://github.com/alexeyw/lot-map",
-   "stars": 1207,
+   "stars": 1215,
    "lang": "TypeScript",
    "desc": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages."
   },
   {
    "name": "Dodaios/ste80-humanizer",
    "url": "https://github.com/Dodaios/ste80-humanizer",
-   "stars": 1180,
+   "stars": 1182,
    "lang": "Python",
    "desc": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared."
   },
   {
    "name": "hyperionaidev/smolmaxxing",
    "url": "https://github.com/hyperionaidev/smolmaxxing",
-   "stars": 1164,
+   "stars": 1167,
    "lang": "C",
    "desc": "maxxing the ability to run different LLMs on the smallest devices possible"
   },
   {
-   "name": "dabingfy-dot/solo-to-team-skills",
-   "url": "https://github.com/dabingfy-dot/solo-to-team-skills",
-   "stars": 1143,
-   "lang": "HTML",
-   "desc": "Human-led MAS toolkit: 16 roles, 6 group templates, four platform bundles, evidence-based review and handoff. 一人成队：一个人统筹多智能体协作。"
+   "name": "clipy-recorder/clipy",
+   "url": "https://github.com/clipy-recorder/clipy",
+   "stars": 1164,
+   "lang": "Rust",
+   "desc": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it."
   },
   {
-   "name": "Red2076-arch/waifu2x-image-upscaler-windows",
-   "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
-   "stars": 1116,
-   "lang": "C++",
-   "desc": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks."
+   "name": "dabingfy-dot/solo-to-team-skills",
+   "url": "https://github.com/dabingfy-dot/solo-to-team-skills",
+   "stars": 1147,
+   "lang": "HTML",
+   "desc": "Human-led MAS toolkit: 16 roles, 6 group templates, four platform bundles, evidence-based review and handoff. 一人成队：一个人统筹多智能体协作。"
   }
  ],
- "updated": "2026-11-29T07:19:08.522683+00:00"
+ "updated": "2026-11-29T20:27:20.219658+00:00"
 }
