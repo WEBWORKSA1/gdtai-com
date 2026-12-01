@@ -1,6 +1,24 @@
 {
  "items": [
   {
+   "id": "jDa0PE8k-5o",
+   "title": "The three fruits puzzle",
+   "channel": "3Blue1Brown",
+   "date": "2026-11-30T21:30:49+00:00"
+  },
+  {
+   "id": "S01Brt-Svdw",
+   "title": "4 years of ChatGPT",
+   "channel": "OpenAI",
+   "date": "2026-11-30T18:46:13+00:00"
+  },
+  {
+   "id": "7URsZ4F9BNs",
+   "title": "3D Printing in OPEN SPACE?!",
+   "channel": "Matt Wolfe",
+   "date": "2026-11-30T16:02:33+00:00"
+  },
+  {
    "id": "gUlFwEG_lD0",
    "title": "They're Making Robot Bees Now?",
    "channel": "Matt Wolfe",
@@ -43,22 +61,10 @@
    "date": "2026-11-25T16:37:45+00:00"
   },
   {
-   "id": "hwKct_1ilEQ",
-   "title": "Finances in ChatGPT: A Beginner’s Guide",
-   "channel": "OpenAI",
-   "date": "2026-11-25T14:00:28+00:00"
-  },
-  {
    "id": "hwWlEuI359w",
    "title": "Claude AI’s Biggest Math Breakthrough Has A Problem.",
    "channel": "Two Minute Papers",
    "date": "2026-11-25T09:54:23+00:00"
-  },
-  {
-   "id": "PQYURWk9-w0",
-   "title": "Most futuristic helmet ever!",
-   "channel": "Matt Wolfe",
-   "date": "2026-11-24T20:11:42+00:00"
   },
   {
    "id": "K8rdrWQRd20",
@@ -122,7 +128,7 @@
   },
   {
    "id": "qbsb9DpdZ6s",
-   "title": "This algorithm changed how I think about compression | Compression & Intelligence, part 3",
+   "title": "This algorithm changed how I think about compression | Compression is Intelligence, part 3",
    "channel": "3Blue1Brown",
    "date": "2026-11-17T16:43:16+00:00"
   },
@@ -143,12 +149,6 @@
    "title": "‘We may release models we can’t control’: Amodei, Altman … and Gemini Carbon",
    "channel": "AI Explained",
    "date": "2026-11-02T17:02:16+00:00"
-  },
-  {
-   "id": "V_uq3v6xK-4",
-   "title": "The Sphere Intersection Puzzle",
-   "channel": "3Blue1Brown",
-   "date": "2026-10-25T14:30:46+00:00"
   },
   {
    "id": "C4Sq3Rot8FU",
@@ -217,5 +217,5 @@
    "date": "2026-01-12T17:55:49+00:00"
   }
  ],
- "updated": "2026-11-30T08:09:50.372434+00:00"
+ "updated": "2026-12-01T01:54:48.118476+00:00"
 }
