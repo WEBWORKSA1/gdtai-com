@@ -1,28 +1,34 @@
 {
  "items": [
   {
-   "id": "LmvFi7__9fc",
-   "title": "Codex Cloud Updates",
+   "id": "4WYkWDsXSRI",
+   "title": "One more round of ideas | OpenAI at AWS re:Invent",
    "channel": "OpenAI",
-   "date": "2026-12-01T21:29:07+00:00"
+   "date": "2026-12-03T02:47:25+00:00"
   },
   {
-   "id": "rpBDJkxxut8",
+   "id": "RF7Tv4AF4tU",
+   "title": "Building Pico Cam with Codex",
+   "channel": "OpenAI",
+   "date": "2026-12-03T01:06:40+00:00"
+  },
+  {
+   "id": "oAZtaKR4Ws4",
    "title": "Inside Quadrillion’s “research lab in a box”",
    "channel": "OpenAI",
-   "date": "2026-12-01T20:14:44+00:00"
+   "date": "2026-12-02T23:49:37+00:00"
   },
   {
-   "id": "rO0NibB0lS4",
-   "title": "Hello from AWS re:Invent 👋",
+   "id": "NXDwvNO4_HI",
+   "title": "Unleash your creativity with Codex",
    "channel": "OpenAI",
-   "date": "2026-12-01T19:33:32+00:00"
+   "date": "2026-12-02T20:42:54+00:00"
   },
   {
-   "id": "JlOGuapN_5k",
-   "title": "Cooking with Codex: Ep. 2",
-   "channel": "OpenAI",
-   "date": "2026-12-01T19:24:18+00:00"
+   "id": "qDpU-JsDfz4",
+   "title": "DeepMind Just Showed Us What AI Was Made For",
+   "channel": "Two Minute Papers",
+   "date": "2026-12-02T09:36:15+00:00"
   },
   {
    "id": "OMJP67YRNXc",
@@ -113,12 +119,6 @@
    "title": "What we make of this moment, will make this moment.",
    "channel": "Anthropic",
    "date": "2026-11-19T15:02:49+00:00"
-  },
-  {
-   "id": "Cy7Wz6Z4TWU",
-   "title": "DeepMind Just Released The Best Thing AI Ever Did",
-   "channel": "Two Minute Papers",
-   "date": "2026-11-19T09:26:19+00:00"
   },
   {
    "id": "pVc6KkjeCfU",
@@ -217,5 +217,5 @@
    "date": "2026-01-12T17:55:49+00:00"
   }
  ],
- "updated": "2026-12-02T02:13:55.939448+00:00"
+ "updated": "2026-12-03T07:06:56.621232+00:00"
 }

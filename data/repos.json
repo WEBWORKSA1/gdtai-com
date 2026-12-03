@@ -1,145 +1,145 @@
 {
  "items": [
   {
-   "name": "KKKKhazix/agent-autoloop",
-   "url": "https://github.com/KKKKhazix/agent-autoloop",
-   "stars": 6988,
-   "lang": "TypeScript",
-   "desc": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。"
-  },
-  {
    "name": "EL4CTEO/fast-anything",
    "url": "https://github.com/EL4CTEO/fast-anything",
-   "stars": 5330,
+   "stars": 5605,
    "lang": "Rust",
    "desc": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#"
   },
   {
    "name": "alesha-pro/llm.asm",
    "url": "https://github.com/alesha-pro/llm.asm",
-   "stars": 4600,
+   "stars": 5202,
    "lang": "Assembly",
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies."
   },
   {
    "name": "nexu-io/opengame",
    "url": "https://github.com/nexu-io/opengame",
-   "stars": 4581,
+   "stars": 5044,
    "lang": "TypeScript",
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat"
   },
   {
    "name": "DeadInternetStudios/100x-engineer-skill",
    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-   "stars": 3284,
+   "stars": 3743,
    "lang": "JavaScript",
    "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code"
   },
   {
+   "name": "pierridotite/mobile-agent-testers",
+   "url": "https://github.com/pierridotite/mobile-agent-testers",
+   "stars": 3267,
+   "lang": "Python",
+   "desc": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bu"
+  },
+  {
    "name": "opensetlabs/openset-llm",
    "url": "https://github.com/opensetlabs/openset-llm",
-   "stars": 3085,
+   "stars": 3244,
    "lang": "Python",
    "desc": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server."
   },
   {
    "name": "sybil-solutions/inference-optimisation-skill",
    "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
-   "stars": 3029,
+   "stars": 3155,
    "lang": "Python",
    "desc": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization"
   },
   {
-   "name": "pierridotite/mobile-agent-testers",
-   "url": "https://github.com/pierridotite/mobile-agent-testers",
-   "stars": 3026,
-   "lang": "Python",
-   "desc": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bu"
-  },
-  {
-   "name": "Sandflow-ai/sand3d",
-   "url": "https://github.com/Sandflow-ai/sand3d",
-   "stars": 2445,
-   "lang": "HTML",
-   "desc": "3D modeling in Python, built for LLMs."
-  },
-  {
    "name": "JosssphZhou/poki",
    "url": "https://github.com/JosssphZhou/poki",
-   "stars": 2414,
+   "stars": 2442,
    "lang": "Swift",
    "desc": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account."
   },
   {
    "name": "voyager-so/vork",
    "url": "https://github.com/voyager-so/vork",
-   "stars": 2185,
+   "stars": 2232,
    "lang": "Rust",
-   "desc": "Headless 3D, VFX, and motion graphics engine for agents"
+   "desc": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU."
   },
   {
    "name": "agentes-chat/agentes-chat",
    "url": "https://github.com/agentes-chat/agentes-chat",
-   "stars": 2153,
+   "stars": 2177,
    "lang": "TypeScript",
    "desc": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and "
   },
   {
+   "name": "wrong-nebula/forma",
+   "url": "https://github.com/wrong-nebula/forma",
+   "stars": 1927,
+   "lang": "Rust",
+   "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+  },
+  {
    "name": "clipy-recorder/clipy",
    "url": "https://github.com/clipy-recorder/clipy",
-   "stars": 1833,
+   "stars": 1889,
    "lang": "Rust",
    "desc": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it."
   },
   {
    "name": "fengyiqicoder/awesome-fable-5.2",
    "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
-   "stars": 1735,
+   "stars": 1835,
    "lang": null,
-   "desc": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 273 live works (every link checked) + 161 video demos, each with a GIF preview and creator credit. Updated daily"
-  },
-  {
-   "name": "kubai087/kubai-icons",
-   "url": "https://github.com/kubai087/kubai-icons",
-   "stars": 1629,
-   "lang": "JavaScript",
-   "desc": "An agent skill that draws animated icons in one consistent style, for Claude Code, Codex and other coding agents. Comes with 2,600+ open-source icons for React, Vue and SVG, and a website to browse th"
+   "desc": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 279 live works (every link checked) + 164 video demos, each with a GIF preview and creator credit. Updated daily"
   },
   {
    "name": "sous-labs/songe",
    "url": "https://github.com/sous-labs/songe",
-   "stars": 1232,
+   "stars": 1250,
    "lang": "Python",
    "desc": "A training engine for your local model, using your idle compute"
   },
   {
    "name": "alexeyw/lot-map",
    "url": "https://github.com/alexeyw/lot-map",
-   "stars": 1229,
+   "stars": 1241,
    "lang": "TypeScript",
    "desc": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages."
   },
   {
    "name": "Dodaios/ste80-humanizer",
    "url": "https://github.com/Dodaios/ste80-humanizer",
-   "stars": 1202,
+   "stars": 1219,
    "lang": "Python",
    "desc": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared."
   },
   {
    "name": "hyperionaidev/smolmaxxing",
    "url": "https://github.com/hyperionaidev/smolmaxxing",
-   "stars": 1185,
-   "lang": "C",
+   "stars": 1202,
+   "lang": "Objective-C++",
    "desc": "maxxing the ability to run different LLMs on the smallest devices possible"
   },
   {
    "name": "dabingfy-dot/solo-to-team-skills",
    "url": "https://github.com/dabingfy-dot/solo-to-team-skills",
-   "stars": 1160,
+   "stars": 1166,
    "lang": "HTML",
    "desc": "Human-led MAS toolkit: 16 roles, 6 group templates, four platform bundles, evidence-based review and handoff. 一人成队：一个人统筹多智能体协作。"
+  },
+  {
+   "name": "mankidev/antialgorithm",
+   "url": "https://github.com/mankidev/antialgorithm",
+   "stars": 1164,
+   "lang": "Python",
+   "desc": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI."
+  },
+  {
+   "name": "erkamyaman/safe-anything",
+   "url": "https://github.com/erkamyaman/safe-anything",
+   "stars": 979,
+   "lang": "Rust",
+   "desc": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rus"
   }
  ],
- "updated": "2026-12-02T02:13:55.939448+00:00"
+ "updated": "2026-12-03T07:06:56.621232+00:00"
 }
