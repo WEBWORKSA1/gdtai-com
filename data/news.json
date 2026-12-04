@@ -1,10 +1,298 @@
 {
  "items": [
   {
+   "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
+   "url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
+   "source": "MarkTechPost",
+   "date": "2026-12-04T05:28:03+00:00"
+  },
+  {
+   "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "source": "Hacker News",
+   "date": "2026-12-04T04:14:12Z"
+  },
+  {
+   "title": "Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source": "Hacker News",
+   "date": "2026-12-04T02:12:12Z"
+  },
+  {
+   "title": "I quit big tech to build with AI",
+   "url": "https://drawsolve.com/blog/building-with-ai",
+   "source": "Hacker News",
+   "date": "2026-12-04T00:55:48Z"
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-04T00:35:52+00:00"
+  },
+  {
+   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+   "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-04T00:14:12+00:00"
+  },
+  {
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "url": "https://huggingface.co/blog/qwen4",
+   "source": "Hugging Face",
+   "date": "2026-12-04T00:00:00+00:00"
+  },
+  {
+   "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+   "source": "NVIDIA Blog",
+   "date": "2026-12-03T23:53:06+00:00"
+  },
+  {
+   "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+   "source": "NVIDIA Blog",
+   "date": "2026-12-03T23:41:53+00:00"
+  },
+  {
+   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+   "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-03T22:22:38+00:00"
+  },
+  {
+   "title": "Redmond WA Police secretly implemented AI mass surveillance",
+   "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+   "source": "Hacker News",
+   "date": "2026-12-03T20:58:47Z"
+  },
+  {
+   "title": "The most important indicator in AI hasn’t turned red yet",
+   "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-03T19:59:55+00:00"
+  },
+  {
+   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-03T19:52:11+00:00"
+  },
+  {
+   "title": "Flux 3.1 Image",
+   "url": "https://bfl.ai/blog/flux-3-1",
+   "source": "Hacker News",
+   "date": "2026-12-03T18:30:20Z"
+  },
+  {
+   "title": "Silicon Valley, is this your king?",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+   "source": "The Verge AI",
+   "date": "2026-12-03T18:15:00-05:00"
+  },
+  {
+   "title": "Introducing mid-conversation instructions in the Gemini API",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "source": "Google AI",
+   "date": "2026-12-03T18:00:00+00:00"
+  },
+  {
+   "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+   "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+   "source": "Hacker News",
+   "date": "2026-12-03T17:59:50Z"
+  },
+  {
+   "title": "Rumors of the encryption AI apocalypse keep coming",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+   "source": "The Verge AI",
+   "date": "2026-12-03T17:59:14-05:00"
+  },
+  {
+   "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+   "source": "NVIDIA Blog",
+   "date": "2026-12-03T17:43:50+00:00"
+  },
+  {
+   "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+   "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-03T17:36:34+00:00"
+  },
+  {
+   "title": "The latest AI news we announced in November 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "source": "Google AI",
+   "date": "2026-12-03T17:00:00+00:00"
+  },
+  {
+   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-03T16:40:08+00:00"
+  },
+  {
+   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-03T16:27:49+00:00"
+  },
+  {
+   "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
+   "url": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
+   "source": "MarkTechPost",
+   "date": "2026-12-03T16:11:33+00:00"
+  },
+  {
+   "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+   "source": "NVIDIA Blog",
+   "date": "2026-12-03T16:00:33+00:00"
+  },
+  {
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "source": "Hugging Face",
+   "date": "2026-12-03T15:55:32+00:00"
+  },
+  {
+   "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "source": "Hacker News",
+   "date": "2026-12-03T15:52:34Z"
+  },
+  {
+   "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+   "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-03T15:48:02+00:00"
+  },
+  {
+   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+   "source": "The Verge AI",
+   "date": "2026-12-03T15:22:46-05:00"
+  },
+  {
+   "title": "Dew’s new web browser is an Arc alternative with AI agents",
+   "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-03T15:17:42+00:00"
+  },
+  {
+   "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
+   "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
+   "source": "Hacker News",
+   "date": "2026-12-03T14:56:10Z"
+  },
+  {
+   "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+   "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-03T14:20:33+00:00"
+  },
+  {
+   "title": "Mistral Crash Dynamics, aka Crashtral",
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "source": "Hacker News",
+   "date": "2026-12-03T14:02:25Z"
+  },
+  {
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "source": "OpenAI",
+   "date": "2026-12-03T14:00:00+00:00"
+  },
+  {
+   "title": "3 Gemini holiday trends — and prompts to try",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "source": "Google AI",
+   "date": "2026-12-03T14:00:00+00:00"
+  },
+  {
+   "title": "Rethinking governance for AI at scale",
+   "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+   "source": "MIT Technology Review",
+   "date": "2026-12-03T14:00:00+00:00"
+  },
+  {
+   "title": "Building for two complementary modes of AI work",
+   "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+   "source": "MIT Technology Review",
+   "date": "2026-12-03T14:00:00+00:00"
+  },
+  {
+   "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+   "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+   "source": "The Verge AI",
+   "date": "2026-12-03T13:00:00-05:00"
+  },
+  {
+   "title": "My AI shopping agent failed me on Black Friday",
+   "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+   "source": "The Verge AI",
+   "date": "2026-12-03T12:42:52-05:00"
+  },
+  {
+   "title": "LinkedIn still has a ton of AI posts",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+   "source": "The Verge AI",
+   "date": "2026-12-03T12:30:05-05:00"
+  },
+  {
+   "title": "How we measure alignment",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "source": "OpenAI",
+   "date": "2026-12-03T12:00:00+00:00"
+  },
+  {
+   "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+   "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+   "source": "The Verge AI",
+   "date": "2026-12-03T11:24:27-05:00"
+  },
+  {
+   "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+   "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+   "source": "The Verge AI",
+   "date": "2026-12-03T10:16:24-05:00"
+  },
+  {
+   "title": "The head of Zocdoc is preparing for a world without websites",
+   "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
+   "source": "The Verge AI",
+   "date": "2026-12-03T10:00:00-05:00"
+  },
+  {
+   "title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
+   "url": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
+   "source": "MarkTechPost",
+   "date": "2026-12-03T08:52:35+00:00"
+  },
+  {
+   "title": "A fictional, and simplified, account of an AI-enabled attack",
+   "url": "https://ai-killchain.airwars.org",
+   "source": "Hacker News",
+   "date": "2026-12-03T08:18:38Z"
+  },
+  {
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "source": "OpenAI",
+   "date": "2026-12-03T08:00:00+00:00"
+  },
+  {
    "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
    "url": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
    "source": "MarkTechPost",
    "date": "2026-12-03T06:50:44+00:00"
+  },
+  {
+   "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+   "source": "The Verge AI",
+   "date": "2026-12-03T05:28:30-05:00"
   },
   {
    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
@@ -25,6 +313,12 @@
    "date": "2026-12-03T01:34:12Z"
   },
   {
+   "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+   "source": "Hacker News",
+   "date": "2026-12-03T00:23:12Z"
+  },
+  {
    "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
    "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
    "source": "NVIDIA Blog",
@@ -37,10 +331,10 @@
    "date": "2026-12-02T21:26:00Z"
   },
   {
-   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-   "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-   "source": "TechCrunch AI",
-   "date": "2026-12-02T20:46:53+00:00"
+   "title": "The Rights Monster Legal, Ethical, and Scientific Problems with AI Personhood",
+   "url": "https://therightsmonster.org/",
+   "source": "Hacker News",
+   "date": "2026-12-02T20:55:39Z"
   },
   {
    "title": "The Generative AI Recommender Report 2026: A Landscape on Semantic IDs, Reinforcement Learning RL and Single-Model Serving",
@@ -59,12 +353,6 @@
    "url": "https://openai.com/business/customer-stories/leave-a-nest",
    "source": "OpenAI",
    "date": "2026-12-02T20:00:00+00:00"
-  },
-  {
-   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-   "source": "TechCrunch AI",
-   "date": "2026-12-02T19:29:16+00:00"
   },
   {
    "title": "Artists are quitting Instagram and Facebook over fears AI will steal their work",
@@ -91,16 +379,10 @@
    "date": "2026-12-02T17:13:01Z"
   },
   {
-   "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-   "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-   "source": "TechCrunch AI",
-   "date": "2026-12-02T17:02:00+00:00"
-  },
-  {
-   "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-   "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-   "source": "TechCrunch AI",
-   "date": "2026-12-02T16:55:23+00:00"
+   "title": "We moved 1.7 TB off pgvector to our own Rust search engine",
+   "url": "https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector",
+   "source": "Hacker News",
+   "date": "2026-12-02T17:05:49Z"
   },
   {
    "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
@@ -121,18 +403,6 @@
    "date": "2026-12-02T16:04:33Z"
   },
   {
-   "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-   "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-   "source": "TechCrunch AI",
-   "date": "2026-12-02T16:00:00+00:00"
-  },
-  {
-   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-   "url": "https://huggingface.co/blog/allenai/molmoweb2",
-   "source": "Hugging Face",
-   "date": "2026-12-02T15:59:23+00:00"
-  },
-  {
    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
    "source": "Hugging Face",
@@ -143,12 +413,6 @@
    "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
    "source": "Hacker News",
    "date": "2026-12-02T14:48:05Z"
-  },
-  {
-   "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-   "source": "TechCrunch AI",
-   "date": "2026-12-02T14:35:00+00:00"
   },
   {
    "title": "Objections to \"AI\"",
@@ -163,18 +427,6 @@
    "date": "2026-12-02T14:24:20+00:00"
   },
   {
-   "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-   "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-   "source": "The Verge AI",
-   "date": "2026-12-02T14:01:43-05:00"
-  },
-  {
-   "title": "AWS is making Anthropic Claude available on-premises for the first time",
-   "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-   "source": "TechCrunch AI",
-   "date": "2026-12-02T14:00:00+00:00"
-  },
-  {
    "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
    "url": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/",
    "source": "MarkTechPost",
@@ -187,40 +439,10 @@
    "date": "2026-12-02T13:17:04+00:00"
   },
   {
-   "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-   "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-   "source": "TechCrunch AI",
-   "date": "2026-12-02T13:01:50+00:00"
-  },
-  {
-   "title": "Motional goes driverless in Las Vegas",
-   "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
-   "source": "TechCrunch AI",
-   "date": "2026-12-02T13:00:00+00:00"
-  },
-  {
-   "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-   "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-   "source": "TechCrunch AI",
-   "date": "2026-12-02T13:00:00+00:00"
-  },
-  {
    "title": "The bitter lesson ate your AI factory",
    "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
    "source": "Hacker News",
    "date": "2026-12-02T11:52:13Z"
-  },
-  {
-   "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-   "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-   "source": "The Verge AI",
-   "date": "2026-12-02T11:00:00-05:00"
-  },
-  {
-   "title": "OpenAI just dropped the cost of Dots by $80 a month",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-   "source": "The Verge AI",
-   "date": "2026-12-02T09:30:00-05:00"
   },
   {
    "title": "Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass",
@@ -235,34 +457,10 @@
    "date": "2026-12-02T08:00:00+00:00"
   },
   {
-   "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-   "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
-   "source": "The Verge AI",
-   "date": "2026-12-02T07:27:57-05:00"
-  },
-  {
-   "title": "Will Congress hunt Jensen Huang for sport?",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
-   "source": "The Verge AI",
-   "date": "2026-12-02T07:00:00-05:00"
-  },
-  {
    "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
    "url": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
    "source": "MarkTechPost",
    "date": "2026-12-02T06:54:35+00:00"
-  },
-  {
-   "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
-   "url": "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/",
-   "source": "MarkTechPost",
-   "date": "2026-12-02T06:25:46+00:00"
-  },
-  {
-   "title": "10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, nexos.ai and 5 More Ranked",
-   "url": "https://www.marktechpost.com/2026/12/01/10-best-ai-gateways/",
-   "source": "MarkTechPost",
-   "date": "2026-12-02T04:34:56+00:00"
   },
   {
    "title": "Code-driven AI illustrations are more useful than images from image models",
@@ -281,423 +479,225 @@
    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
    "source": "OpenAI",
    "date": "2026-12-02T01:05:00+00:00"
-  },
-  {
-   "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-   "url": "https://openai.com/business/customer-stories/godaddy",
-   "source": "OpenAI",
-   "date": "2026-12-02T00:00:00+00:00"
-  },
-  {
-   "title": "Momentic builds software tests that adapt as products change",
-   "url": "https://openai.com/business/customer-stories/momentic",
-   "source": "OpenAI",
-   "date": "2026-12-02T00:00:00+00:00"
-  },
-  {
-   "title": "Bringing dots to more people in ChatGPT",
-   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-   "source": "OpenAI",
-   "date": "2026-12-02T00:00:00+00:00"
-  },
-  {
-   "title": "Voice Code Bench joins the Open ASR Leaderboard",
-   "url": "https://huggingface.co/blog/voice-code-bench",
-   "source": "Hugging Face",
-   "date": "2026-12-02T00:00:00+00:00"
-  },
-  {
-   "title": "The unfolding Jensen Huang scandal: a timeline",
-   "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-   "source": "TechCrunch AI",
-   "date": "2026-12-01T23:45:58+00:00"
-  },
-  {
-   "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
-   "source": "NVIDIA Blog",
-   "date": "2026-12-01T23:13:57+00:00"
-  },
-  {
-   "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
-   "source": "NVIDIA Blog",
-   "date": "2026-12-01T22:23:50+00:00"
-  },
-  {
-   "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
-   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-   "source": "NVIDIA Blog",
-   "date": "2026-12-01T22:12:59+00:00"
-  },
-  {
-   "title": "Character.AI to auction chats from 2.1M minors’ accounts, 42 AGs sue to stop it",
-   "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
-   "source": "Hacker News",
-   "date": "2026-12-01T21:20:50Z"
-  },
-  {
-   "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-   "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-   "source": "Hacker News",
-   "date": "2026-12-01T18:05:55Z"
-  },
-  {
-   "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-   "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-   "source": "NVIDIA Blog",
-   "date": "2026-12-01T18:00:22+00:00"
-  },
-  {
-   "title": "Google will allow you to opt out of AI training without losing your search history",
-   "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-   "source": "The Verge AI",
-   "date": "2026-12-01T17:15:33-05:00"
-  },
-  {
-   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-   "source": "Hacker News",
-   "date": "2026-12-01T17:06:27Z"
-  },
-  {
-   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-   "source": "Google DeepMind",
-   "date": "2026-12-01T16:58:29+00:00"
-  },
-  {
-   "title": "OpenAI and AWS expand partnership at re:Invent",
-   "url": "https://openai.com/index/openai-aws-reinvent-2026",
-   "source": "OpenAI",
-   "date": "2026-12-01T16:30:00+00:00"
-  },
-  {
-   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-   "source": "Hacker News",
-   "date": "2026-12-01T16:27:59Z"
-  },
-  {
-   "title": "Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder",
-   "url": "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/",
-   "source": "MarkTechPost",
-   "date": "2026-12-01T16:09:13+00:00"
-  },
-  {
-   "title": "Anthropic seemed poised to end privacy — then its research dropped",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-   "source": "The Verge AI",
-   "date": "2026-12-01T16:07:43-05:00"
-  },
-  {
-   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-   "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-   "source": "Hugging Face",
-   "date": "2026-12-01T15:50:26+00:00"
-  },
-  {
-   "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-   "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-   "source": "The Verge AI",
-   "date": "2026-12-01T15:45:10-05:00"
-  },
-  {
-   "title": "Building the next cognitive network",
-   "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-   "source": "MIT Technology Review",
-   "date": "2026-12-01T15:00:00+00:00"
-  },
-  {
-   "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
-   "url": "https://gomodel.enterpilot.io/",
-   "source": "Hacker News",
-   "date": "2026-12-01T14:24:52Z"
-  },
-  {
-   "title": "Securing the enterprise with AI detection and response",
-   "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-   "source": "MIT Technology Review",
-   "date": "2026-12-01T13:00:00+00:00"
-  },
-  {
-   "title": "Muse Charm launches this week, and it’s going on sale today",
-   "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-   "source": "The Verge AI",
-   "date": "2026-12-01T12:34:13-05:00"
-  },
-  {
-   "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-   "source": "Hacker News",
-   "date": "2026-12-01T12:13:00Z"
-  },
-  {
-   "title": "Raising the stakes for enterprise networks with AI modernization",
-   "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-   "source": "MIT Technology Review",
-   "date": "2026-12-01T12:00:00+00:00"
-  },
-  {
-   "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-   "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-   "source": "MIT Technology Review",
-   "date": "2026-12-01T10:25:16+00:00"
-  },
-  {
-   "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
-   "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-   "source": "The Verge AI",
-   "date": "2026-12-01T10:21:28-05:00"
-  },
-  {
-   "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-   "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-   "source": "NVIDIA Blog",
-   "date": "2026-12-01T10:00:52+00:00"
-  },
-  {
-   "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-   "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-   "source": "NVIDIA Blog",
-   "date": "2026-12-01T10:00:47+00:00"
-  },
-  {
-   "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-   "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
-   "source": "NVIDIA Blog",
-   "date": "2026-12-01T10:00:31+00:00"
-  },
-  {
-   "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-   "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-   "source": "NVIDIA Blog",
-   "date": "2026-12-01T10:00:26+00:00"
-  },
-  {
-   "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-   "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
-   "source": "NVIDIA Blog",
-   "date": "2026-12-01T10:00:08+00:00"
   }
  ],
  "papers": [
   {
-   "title": "Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs",
-   "url": "https://arxiv.org/abs/2612.02471",
+   "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+   "url": "https://arxiv.org/abs/2612.04372",
    "source": "arXiv cs.AI",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "A possible path towards intelligence",
-   "url": "https://arxiv.org/abs/2612.02533",
+   "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+   "url": "https://arxiv.org/abs/2612.04420",
    "source": "arXiv cs.AI",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "Language models as blind estimators of real-world health data",
-   "url": "https://arxiv.org/abs/2612.02538",
+   "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+   "url": "https://arxiv.org/abs/2612.04441",
    "source": "arXiv cs.AI",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
-   "url": "https://arxiv.org/abs/2612.02543",
+   "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+   "url": "https://arxiv.org/abs/2612.04464",
    "source": "arXiv cs.AI",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "Multimodal AI Detection In Two Words",
-   "url": "https://arxiv.org/abs/2612.02621",
+   "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+   "url": "https://arxiv.org/abs/2612.04470",
    "source": "arXiv cs.AI",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "Detecting Abliteration as a Projection of the Base Weights",
-   "url": "https://arxiv.org/abs/2612.02704",
+   "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+   "url": "https://arxiv.org/abs/2612.04538",
    "source": "arXiv cs.AI",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "Language as a First-Class Citizen in Multimodal Representation Learning",
-   "url": "https://arxiv.org/abs/2612.02712",
+   "title": "Intelligence as a Resource",
+   "url": "https://arxiv.org/abs/2612.04545",
    "source": "arXiv cs.AI",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
-   "url": "https://arxiv.org/abs/2612.02720",
+   "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+   "url": "https://arxiv.org/abs/2612.04571",
    "source": "arXiv cs.AI",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team",
-   "url": "https://arxiv.org/abs/2612.02741",
+   "title": "Deeper in the Tropics: Transferable Neural Scheduling on Switched Max-Plus Models",
+   "url": "https://arxiv.org/abs/2612.04583",
    "source": "arXiv cs.AI",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas",
-   "url": "https://arxiv.org/abs/2612.02743",
+   "title": "Which Read Supplied That Reply? Auditing Shared and Cached MCP Work",
+   "url": "https://arxiv.org/abs/2612.04590",
    "source": "arXiv cs.AI",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
-   "url": "https://arxiv.org/abs/2612.02758",
+   "title": "Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit",
+   "url": "https://arxiv.org/abs/2612.04593",
    "source": "arXiv cs.AI",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
-   "url": "https://arxiv.org/abs/2612.02770",
+   "title": "A Game-Integrated On-Device Gaming Assistant",
+   "url": "https://arxiv.org/abs/2612.04595",
    "source": "arXiv cs.AI",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "Dissociating word retrieval from semantic control in lesioned language models",
-   "url": "https://arxiv.org/abs/2612.02466",
+   "title": "Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs",
+   "url": "https://arxiv.org/abs/2612.04365",
    "source": "arXiv cs.CL",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search",
-   "url": "https://arxiv.org/abs/2612.02673",
+   "title": "Data Diversity Matters: How Varied Data Mixtures Lead to Robust Pretrained Language Models for Luxembourgish",
+   "url": "https://arxiv.org/abs/2612.04461",
    "source": "arXiv cs.CL",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue",
-   "url": "https://arxiv.org/abs/2612.02814",
+   "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
+   "url": "https://arxiv.org/abs/2612.04520",
    "source": "arXiv cs.CL",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
-   "url": "https://arxiv.org/abs/2612.02821",
+   "title": "Architectural Limits on Working Memory Make LLMs More Human-Like",
+   "url": "https://arxiv.org/abs/2612.04579",
    "source": "arXiv cs.CL",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "Coh-Metrix for German: Development, Validation, and Cross-Linguistic Evaluation of a Multilevel Text Analysis Resource",
-   "url": "https://arxiv.org/abs/2612.02824",
+   "title": "US Triage Bench: Models Answer the Question Asked and Miss the One That Matters",
+   "url": "https://arxiv.org/abs/2612.04587",
    "source": "arXiv cs.CL",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "LIM-Fuse: Automatic Lexical Hate Speech Detection through Anchor Identification and Multi-Source Fusion",
-   "url": "https://arxiv.org/abs/2612.02832",
+   "title": "Loop Deeper or Branch Wider? Final-Loop Mixtures for Looped Language Models",
+   "url": "https://arxiv.org/abs/2612.04683",
    "source": "arXiv cs.CL",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "What Gets Lost in the Mix: Revisiting the Universal Refusal Direction under Multilingual Blending",
-   "url": "https://arxiv.org/abs/2612.02865",
+   "title": "DataSmith: Synthesizing Multilingual Instruction-Tuning Data with the Help of External Tools",
+   "url": "https://arxiv.org/abs/2612.04691",
    "source": "arXiv cs.CL",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "A Brief Write Induces Sustained Reasoning: Jacobian Steering of Reasoning Modes",
-   "url": "https://arxiv.org/abs/2612.02867",
+   "title": "A Neuro-Symbolic Framework for Knowledge Graph Construction from Text",
+   "url": "https://arxiv.org/abs/2612.04731",
    "source": "arXiv cs.CL",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "Remember Me: Enhancing Long-term Character Persistence in LLM-Generated Stories using Knowledge Graphs",
-   "url": "https://arxiv.org/abs/2612.02922",
+   "title": "FonBench: A Tone-Aware Benchmark for Fongbe Speech Recognition",
+   "url": "https://arxiv.org/abs/2612.04743",
    "source": "arXiv cs.CL",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "LLMs Probe, Experts Decide: Disagreement-Guided Taxonomy Refinement",
-   "url": "https://arxiv.org/abs/2612.02935",
+   "title": "QS-Graph: Query-Shot Augmentation and Graph Hyperlink Expansion for Large-Scale Tool Retrieval",
+   "url": "https://arxiv.org/abs/2612.04768",
    "source": "arXiv cs.CL",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "PreLat: Prefill States as Latent Messages Between Model Families",
-   "url": "https://arxiv.org/abs/2612.02983",
+   "title": "DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR",
+   "url": "https://arxiv.org/abs/2612.04814",
    "source": "arXiv cs.CL",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "DLA: Decomposed Latent Attention for Looped Language Models",
-   "url": "https://arxiv.org/abs/2612.02990",
+   "title": "Hybrid-Recast: Converting Qwen3 to a GQA-Mamba2 Hybrid",
+   "url": "https://arxiv.org/abs/2612.04818",
    "source": "arXiv cs.CL",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "Bipartite Edge Recovery in Formalized Mathematics",
-   "url": "https://arxiv.org/abs/2612.02458",
+   "title": "Scaling fMRI Foundation Models with Native-Space Data from Heterogeneous Public Studies",
+   "url": "https://arxiv.org/abs/2612.04367",
    "source": "arXiv cs.LG",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
-   "url": "https://arxiv.org/abs/2612.02459",
+   "title": "MORS: Metric-ORthogonal Sparse Factorization for Loss-Aware LLM Compression",
+   "url": "https://arxiv.org/abs/2612.04379",
    "source": "arXiv cs.LG",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "Linked flows - accelerating flow matching using instantaneous transformations",
-   "url": "https://arxiv.org/abs/2612.02460",
+   "title": "Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting",
+   "url": "https://arxiv.org/abs/2612.04403",
    "source": "arXiv cs.LG",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "Convolutional Neural Network-Driven Item Response Theory: Mechanisms for Accuracy Improvement in Computerized Adaptive Testing",
-   "url": "https://arxiv.org/abs/2612.02461",
+   "title": "Noise Is Cheap, Truncation Is Not: Retraining-Free Compression and Edge Deployment of a Transformer-to-Gradient-Boosting Emergency Triage Model under a Non-Inferiority Rule",
+   "url": "https://arxiv.org/abs/2612.04455",
    "source": "arXiv cs.LG",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "SympNO: Intrinsic structure-preserving symplectic neural operator for Hamiltonian PDEs",
-   "url": "https://arxiv.org/abs/2612.02462",
+   "title": "Causally aware reinforcement learning agents for autonomous cyber defence",
+   "url": "https://arxiv.org/abs/2612.04458",
    "source": "arXiv cs.LG",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "SCOPE: Decoupling Condition Scaffolds from Diffusion Targets for Probabilistic Traffic Imputation",
-   "url": "https://arxiv.org/abs/2612.02463",
+   "title": "LOCAL: Local-Curvature Advantage Logit Regression for Scalable Policy Optimization",
+   "url": "https://arxiv.org/abs/2612.04462",
    "source": "arXiv cs.LG",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "SOM-Gold: Comparative Representation Learning Framework for Hyperspectral Mineral Exploration",
-   "url": "https://arxiv.org/abs/2612.02464",
+   "title": "What the Geometry of Good Models Tells Us",
+   "url": "https://arxiv.org/abs/2612.04475",
    "source": "arXiv cs.LG",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "Tokens in Orbit: Collaborative Large AI Inference across Space, Aerial, and Ground Networks",
-   "url": "https://arxiv.org/abs/2612.02465",
+   "title": "ShatterNet: Progress-Dependent Parameter Sharing for Multi-Agent Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2612.04531",
    "source": "arXiv cs.LG",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "Predicting Sepsis in Low-Resource Environments: A Deployable, Light Mixture of Experts Model",
-   "url": "https://arxiv.org/abs/2612.02472",
+   "title": "What Standard Evaluation Misses in Small-Model RLVR: Evidence from 30 Countdown Training Runs",
+   "url": "https://arxiv.org/abs/2612.04560",
    "source": "arXiv cs.LG",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "Weighing the World: How Physical Systems Can Hold Knowledge and Know",
-   "url": "https://arxiv.org/abs/2612.02590",
+   "title": "Does Multi-Agent Debate Beat Sampling? Correction, Dependence and Measurement Error",
+   "url": "https://arxiv.org/abs/2612.04570",
    "source": "arXiv cs.LG",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "Accelerating Complex-valued Uncertainty Estimation via Sparsity Exploration and Exploitation",
-   "url": "https://arxiv.org/abs/2612.02622",
+   "title": "Transferability of Spatiotemporal coVariance Neural Networks for Multiscale fMRI Analysis",
+   "url": "https://arxiv.org/abs/2612.04584",
    "source": "arXiv cs.LG",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   },
   {
-   "title": "Efficient Algorithms for Lifelong Representation Learning in Linear Bandits Beyond Task Diversity",
-   "url": "https://arxiv.org/abs/2612.02637",
+   "title": "Generalized Residual Closure: A Unified Theory of Continual Learning and Recursive Self-Improvement",
+   "url": "https://arxiv.org/abs/2612.04596",
    "source": "arXiv cs.LG",
-   "date": "2026-12-03T00:00:00-05:00"
+   "date": "2026-12-04T00:00:00-05:00"
   }
  ],
- "updated": "2026-12-03T07:06:56.621232+00:00"
+ "updated": "2026-12-04T07:51:36.616442+00:00"
 }

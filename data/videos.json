@@ -1,28 +1,46 @@
 {
  "items": [
   {
-   "id": "4WYkWDsXSRI",
-   "title": "One more round of ideas | OpenAI at AWS re:Invent",
+   "id": "la8wDFOcAbM",
+   "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
    "channel": "OpenAI",
-   "date": "2026-12-03T02:47:25+00:00"
+   "date": "2026-12-04T07:00:38+00:00"
   },
   {
-   "id": "RF7Tv4AF4tU",
-   "title": "Building Pico Cam with Codex",
+   "id": "Y0TCFh57s2A",
+   "title": "Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3",
    "channel": "OpenAI",
-   "date": "2026-12-03T01:06:40+00:00"
+   "date": "2026-12-04T07:00:26+00:00"
   },
   {
-   "id": "oAZtaKR4Ws4",
-   "title": "Inside Quadrillion’s “research lab in a box”",
+   "id": "7WAElql7uJM",
+   "title": "Add AI to your Site | Getting Started with ChatGPT Sites · Ep. 4",
    "channel": "OpenAI",
-   "date": "2026-12-02T23:49:37+00:00"
+   "date": "2026-12-04T07:00:15+00:00"
   },
   {
-   "id": "NXDwvNO4_HI",
-   "title": "Unleash your creativity with Codex",
+   "id": "rjs6HzIq_xc",
+   "title": "Build Sites with your dot | Getting Started with ChatGPT Sites · Ep. 5",
    "channel": "OpenAI",
-   "date": "2026-12-02T20:42:54+00:00"
+   "date": "2026-12-04T07:00:12+00:00"
+  },
+  {
+   "id": "XIuZWuY_MB0",
+   "title": "AI, jobs and the future of the economy",
+   "channel": "Google DeepMind",
+   "date": "2026-12-03T18:09:58+00:00"
+  },
+  {
+   "id": "XLluTk3LyKY",
+   "title": "These Headphones Can Hear Your Silent Thoughts",
+   "channel": "Matt Wolfe",
+   "date": "2026-12-03T15:40:54+00:00"
+  },
+  {
+   "id": "rQktQuQajV0",
+   "title": "Claude’s New Discovery Is Not What You Think",
+   "channel": "Two Minute Papers",
+   "date": "2026-12-03T09:52:34+00:00"
   },
   {
    "id": "qDpU-JsDfz4",
@@ -67,12 +85,6 @@
    "date": "2026-11-27T01:01:54+00:00"
   },
   {
-   "id": "BWpsNrkt6Z4",
-   "title": "I've never seen a drone do this...",
-   "channel": "Matt Wolfe",
-   "date": "2026-11-25T16:37:45+00:00"
-  },
-  {
    "id": "hwWlEuI359w",
    "title": "Claude AI’s Biggest Math Breakthrough Has A Problem.",
    "channel": "Two Minute Papers",
@@ -83,12 +95,6 @@
    "title": "How AI is finding the hidden rules of the human brain",
    "channel": "Google DeepMind",
    "date": "2026-11-24T17:51:08+00:00"
-  },
-  {
-   "id": "1jPdehG3Hms",
-   "title": "Claude AI Solved The Secret Of Black Holes",
-   "channel": "Two Minute Papers",
-   "date": "2026-11-23T07:37:52+00:00"
   },
   {
    "id": "zqzk43bSdDI",
@@ -119,12 +125,6 @@
    "title": "What we make of this moment, will make this moment.",
    "channel": "Anthropic",
    "date": "2026-11-19T15:02:49+00:00"
-  },
-  {
-   "id": "pVc6KkjeCfU",
-   "title": "Behind the scenes with Genie 4",
-   "channel": "Google DeepMind",
-   "date": "2026-11-18T18:12:24+00:00"
   },
   {
    "id": "qbsb9DpdZ6s",
@@ -217,5 +217,5 @@
    "date": "2026-01-12T17:55:49+00:00"
   }
  ],
- "updated": "2026-12-03T07:06:56.621232+00:00"
+ "updated": "2026-12-04T07:51:36.616442+00:00"
 }
