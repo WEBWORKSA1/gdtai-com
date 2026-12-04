@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "vWbrjkqwXkQ",
+   "title": "AI News: Did AI Just Break The Entire Internet?",
+   "channel": "Matt Wolfe",
+   "date": "2026-12-04T20:20:12+00:00"
+  },
+  {
+   "id": "HyOg_PdrvGg",
+   "title": "Getting started with dots",
+   "channel": "OpenAI",
+   "date": "2026-12-04T18:00:05+00:00"
+  },
+  {
+   "id": "82q_tzFR-BI",
+   "title": "How GoDaddy scales security with OpenAI Daybreak",
+   "channel": "OpenAI",
+   "date": "2026-12-04T16:00:37+00:00"
+  },
+  {
+   "id": "3fdXzARBH3s",
+   "title": "How 1 photo can teach a robot a brand-new task",
+   "channel": "Google DeepMind",
+   "date": "2026-12-04T14:51:39+00:00"
+  },
+  {
    "id": "la8wDFOcAbM",
    "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
    "channel": "OpenAI",
@@ -11,18 +35,6 @@
    "title": "Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3",
    "channel": "OpenAI",
    "date": "2026-12-04T07:00:26+00:00"
-  },
-  {
-   "id": "7WAElql7uJM",
-   "title": "Add AI to your Site | Getting Started with ChatGPT Sites · Ep. 4",
-   "channel": "OpenAI",
-   "date": "2026-12-04T07:00:15+00:00"
-  },
-  {
-   "id": "rjs6HzIq_xc",
-   "title": "Build Sites with your dot | Getting Started with ChatGPT Sites · Ep. 5",
-   "channel": "OpenAI",
-   "date": "2026-12-04T07:00:12+00:00"
   },
   {
    "id": "XIuZWuY_MB0",
@@ -79,12 +91,6 @@
    "date": "2026-11-27T08:42:30+00:00"
   },
   {
-   "id": "4omPdu3mAEE",
-   "title": "Get Your Uber Eats Via Drone",
-   "channel": "Matt Wolfe",
-   "date": "2026-11-27T01:01:54+00:00"
-  },
-  {
    "id": "hwWlEuI359w",
    "title": "Claude AI’s Biggest Math Breakthrough Has A Problem.",
    "channel": "Two Minute Papers",
@@ -113,12 +119,6 @@
    "title": "Anthropic IPOs, GPT 6.2 Astra Arrives, But There’s a Bigger Story",
    "channel": "AI Explained",
    "date": "2026-11-19T20:03:10+00:00"
-  },
-  {
-   "id": "FORdPIWOH5k",
-   "title": "Is Gemini our path to AGI?",
-   "channel": "Google DeepMind",
-   "date": "2026-11-19T19:58:06+00:00"
   },
   {
    "id": "JDsFHmq9hlA",
@@ -217,5 +217,5 @@
    "date": "2026-01-12T17:55:49+00:00"
   }
  ],
- "updated": "2026-12-04T07:51:36.616442+00:00"
+ "updated": "2026-12-04T20:45:10.851796+00:00"
 }

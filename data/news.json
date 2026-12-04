@@ -1,6 +1,102 @@
 {
  "items": [
   {
+   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-04T18:52:15+00:00"
+  },
+  {
+   "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+   "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+   "source": "MarkTechPost",
+   "date": "2026-12-04T16:37:31+00:00"
+  },
+  {
+   "title": "The spectrum between coding and vibe coding",
+   "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+   "source": "Hacker News",
+   "date": "2026-12-04T16:33:53Z"
+  },
+  {
+   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "url": "https://an.dywa.ng/ecc.html",
+   "source": "Hacker News",
+   "date": "2026-12-04T16:00:11Z"
+  },
+  {
+   "title": "Expanding AI access for California’s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "source": "OpenAI",
+   "date": "2026-12-04T16:00:00+00:00"
+  },
+  {
+   "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+   "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+   "source": "AWS ML Blog",
+   "date": "2026-12-04T15:47:36+00:00"
+  },
+  {
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "source": "Hugging Face",
+   "date": "2026-12-04T15:30:06+00:00"
+  },
+  {
+   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "source": "The Verge AI",
+   "date": "2026-12-04T13:45:03-05:00"
+  },
+  {
+   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "source": "Hacker News",
+   "date": "2026-12-04T13:35:38Z"
+  },
+  {
+   "title": "The biggest obstacle to runaway AI is paying for compute",
+   "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-04T13:00:00+00:00"
+  },
+  {
+   "title": "Ask HN: What non-AI products are you working on?",
+   "url": "https://news.ycombinator.com/item?id=50760079",
+   "source": "Hacker News",
+   "date": "2026-12-04T12:52:27Z"
+  },
+  {
+   "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+   "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+   "source": "MarkTechPost",
+   "date": "2026-12-04T10:50:28+00:00"
+  },
+  {
+   "title": "DoorDash systems were hacked using ‘automated AI tools’",
+   "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+   "source": "The Verge AI",
+   "date": "2026-12-04T08:57:34-05:00"
+  },
+  {
+   "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
+   "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+   "source": "MarkTechPost",
+   "date": "2026-12-04T08:17:08+00:00"
+  },
+  {
+   "title": "Intellectual Debt After Generative AI",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "source": "Hacker News",
+   "date": "2026-12-04T07:24:44Z"
+  },
+  {
+   "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+   "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+   "source": "The Verge AI",
+   "date": "2026-12-04T07:00:00-05:00"
+  },
+  {
    "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
    "url": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
    "source": "MarkTechPost",
@@ -187,12 +283,6 @@
    "date": "2026-12-03T14:56:10Z"
   },
   {
-   "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-   "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-   "source": "TechCrunch AI",
-   "date": "2026-12-03T14:20:33+00:00"
-  },
-  {
    "title": "Mistral Crash Dynamics, aka Crashtral",
    "url": "https://mistral.ai/news/mistral-crash-dynamics/",
    "source": "Hacker News",
@@ -253,18 +343,6 @@
    "date": "2026-12-03T11:24:27-05:00"
   },
   {
-   "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-   "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-   "source": "The Verge AI",
-   "date": "2026-12-03T10:16:24-05:00"
-  },
-  {
-   "title": "The head of Zocdoc is preparing for a world without websites",
-   "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-   "source": "The Verge AI",
-   "date": "2026-12-03T10:00:00-05:00"
-  },
-  {
    "title": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
    "url": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
    "source": "MarkTechPost",
@@ -283,28 +361,22 @@
    "date": "2026-12-03T08:00:00+00:00"
   },
   {
+   "title": "Show HN: Custom X64-86 Operating System Written from Scratch",
+   "url": "https://github.com/adriantips/boltossource",
+   "source": "Hacker News",
+   "date": "2026-12-03T06:51:12Z"
+  },
+  {
    "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
    "url": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/",
    "source": "MarkTechPost",
    "date": "2026-12-03T06:50:44+00:00"
   },
   {
-   "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-   "source": "The Verge AI",
-   "date": "2026-12-03T05:28:30-05:00"
-  },
-  {
    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
    "source": "Hugging Face",
    "date": "2026-12-03T05:01:31+00:00"
-  },
-  {
-   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-   "source": "TechCrunch AI",
-   "date": "2026-12-03T02:10:36+00:00"
   },
   {
    "title": "Sanders Declares a National Emergency on AI",
@@ -407,78 +479,6 @@
    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
    "source": "Hugging Face",
    "date": "2026-12-02T15:06:47+00:00"
-  },
-  {
-   "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-   "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-   "source": "Hacker News",
-   "date": "2026-12-02T14:48:05Z"
-  },
-  {
-   "title": "Objections to \"AI\"",
-   "url": "https://eugenrochko.com/robots",
-   "source": "Hacker News",
-   "date": "2026-12-02T14:34:39Z"
-  },
-  {
-   "title": "AWS Alternatives Compared 2026: 10 Cheaper Clouds Ranked by Real Cost",
-   "url": "https://www.marktechpost.com/2026/12/02/cheaper-aws-alternatives/",
-   "source": "MarkTechPost",
-   "date": "2026-12-02T14:24:20+00:00"
-  },
-  {
-   "title": "Alibaba Qwen Releases Qwen-Audio-3.1-Live, a Full-Duplex Voice Model That Talks While Agents Work",
-   "url": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/",
-   "source": "MarkTechPost",
-   "date": "2026-12-02T13:42:13+00:00"
-  },
-  {
-   "title": "Meet IBM Granite Docling V2: A Family of Open 2B and 500M Models that Converts Pages to DocLang",
-   "url": "https://www.marktechpost.com/2026/12/02/ibm-granite-docling-v2-doclang-document-conversion/",
-   "source": "MarkTechPost",
-   "date": "2026-12-02T13:17:04+00:00"
-  },
-  {
-   "title": "The bitter lesson ate your AI factory",
-   "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-   "source": "Hacker News",
-   "date": "2026-12-02T11:52:13Z"
-  },
-  {
-   "title": "Prior Labs Releases TabPFN-4: A Tabular Foundation Model That Uses 10M Rows as Context in One Forward Pass",
-   "url": "https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/",
-   "source": "MarkTechPost",
-   "date": "2026-12-02T08:38:21+00:00"
-  },
-  {
-   "title": "Joint statement on transition to post-quantum cryptography",
-   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-   "source": "OpenAI",
-   "date": "2026-12-02T08:00:00+00:00"
-  },
-  {
-   "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
-   "url": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
-   "source": "MarkTechPost",
-   "date": "2026-12-02T06:54:35+00:00"
-  },
-  {
-   "title": "Code-driven AI illustrations are more useful than images from image models",
-   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-   "source": "Hacker News",
-   "date": "2026-12-02T01:56:11Z"
-  },
-  {
-   "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-   "source": "NVIDIA Blog",
-   "date": "2026-12-02T01:19:00+00:00"
-  },
-  {
-   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-   "source": "OpenAI",
-   "date": "2026-12-02T01:05:00+00:00"
   }
  ],
  "papers": [
@@ -699,5 +699,5 @@
    "date": "2026-12-04T00:00:00-05:00"
   }
  ],
- "updated": "2026-12-04T07:51:36.616442+00:00"
+ "updated": "2026-12-04T20:45:10.851796+00:00"
 }
