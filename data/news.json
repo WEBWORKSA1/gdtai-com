@@ -1,10 +1,58 @@
 {
  "items": [
   {
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-05T01:29:08+00:00"
+  },
+  {
+   "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+   "url": "https://andonlabs.com/evals/mmm-bench",
+   "source": "Hacker News",
+   "date": "2026-12-05T01:02:50Z"
+  },
+  {
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-05T00:14:47+00:00"
+  },
+  {
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-04T22:07:35+00:00"
+  },
+  {
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+   "source": "TechCrunch AI",
+   "date": "2026-12-04T21:02:42+00:00"
+  },
+  {
+   "title": "Minimax M4 Benchmarks on Artificial Analysis",
+   "url": "https://artificialanalysis.ai/models/minimax-m4",
+   "source": "Hacker News",
+   "date": "2026-12-04T20:35:27Z"
+  },
+  {
+   "title": "Who is accountable for the acts of AI systems?",
+   "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+   "source": "Hacker News",
+   "date": "2026-12-04T19:20:57Z"
+  },
+  {
    "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
    "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
    "source": "TechCrunch AI",
    "date": "2026-12-04T18:52:15+00:00"
+  },
+  {
+   "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
+   "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+   "source": "Hacker News",
+   "date": "2026-12-04T18:44:07Z"
   },
   {
    "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
@@ -133,6 +181,12 @@
    "date": "2026-12-04T00:14:12+00:00"
   },
   {
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "source": "OpenAI",
+   "date": "2026-12-04T00:00:00+00:00"
+  },
+  {
    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
    "url": "https://huggingface.co/blog/qwen4",
    "source": "Hugging Face",
@@ -223,18 +277,6 @@
    "date": "2026-12-03T17:00:00+00:00"
   },
   {
-   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-   "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-   "source": "TechCrunch AI",
-   "date": "2026-12-03T16:40:08+00:00"
-  },
-  {
-   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-   "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-   "source": "TechCrunch AI",
-   "date": "2026-12-03T16:27:49+00:00"
-  },
-  {
    "title": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
    "url": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
    "source": "MarkTechPost",
@@ -259,22 +301,10 @@
    "date": "2026-12-03T15:52:34Z"
   },
   {
-   "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-   "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-   "source": "TechCrunch AI",
-   "date": "2026-12-03T15:48:02+00:00"
-  },
-  {
    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
    "source": "The Verge AI",
    "date": "2026-12-03T15:22:46-05:00"
-  },
-  {
-   "title": "Dew’s new web browser is an Arc alternative with AI agents",
-   "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-   "source": "TechCrunch AI",
-   "date": "2026-12-03T15:17:42+00:00"
   },
   {
    "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
@@ -449,36 +479,6 @@
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
    "source": "Hacker News",
    "date": "2026-12-02T17:13:01Z"
-  },
-  {
-   "title": "We moved 1.7 TB off pgvector to our own Rust search engine",
-   "url": "https://circleback.ai/blog/moving-meeting-search-off-postgres-and-pgvector",
-   "source": "Hacker News",
-   "date": "2026-12-02T17:05:49Z"
-  },
-  {
-   "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
-   "url": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
-   "source": "Hacker News",
-   "date": "2026-12-02T16:23:29Z"
-  },
-  {
-   "title": "SubQSavant: 4M Context Window LLM",
-   "url": "https://subq.ai/",
-   "source": "Hacker News",
-   "date": "2026-12-02T16:21:27Z"
-  },
-  {
-   "title": "AI 'prepping' for the medium term",
-   "url": "https://anil.recoil.org/notes/ai-prepping",
-   "source": "Hacker News",
-   "date": "2026-12-02T16:04:33Z"
-  },
-  {
-   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-   "source": "Hugging Face",
-   "date": "2026-12-02T15:06:47+00:00"
   }
  ],
  "papers": [
@@ -699,5 +699,5 @@
    "date": "2026-12-04T00:00:00-05:00"
   }
  ],
- "updated": "2026-12-04T20:45:10.851796+00:00"
+ "updated": "2026-12-05T07:38:33.784817+00:00"
 }

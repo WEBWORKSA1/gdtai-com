@@ -1,6 +1,12 @@
 {
  "items": [
   {
+   "id": "v_8JKG3rwQc",
+   "title": "How GoDaddy scales security with OpenAI Daybreak",
+   "channel": "OpenAI",
+   "date": "2026-12-04T22:31:42+00:00"
+  },
+  {
    "id": "vWbrjkqwXkQ",
    "title": "AI News: Did AI Just Break The Entire Internet?",
    "channel": "Matt Wolfe",
@@ -29,12 +35,6 @@
    "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
    "channel": "OpenAI",
    "date": "2026-12-04T07:00:38+00:00"
-  },
-  {
-   "id": "Y0TCFh57s2A",
-   "title": "Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3",
-   "channel": "OpenAI",
-   "date": "2026-12-04T07:00:26+00:00"
   },
   {
    "id": "XIuZWuY_MB0",
@@ -217,5 +217,5 @@
    "date": "2026-01-12T17:55:49+00:00"
   }
  ],
- "updated": "2026-12-04T20:45:10.851796+00:00"
+ "updated": "2026-12-05T07:38:33.784817+00:00"
 }
