@@ -3,143 +3,143 @@
   {
    "name": "wrong-nebula/forma",
    "url": "https://github.com/wrong-nebula/forma",
-   "stars": 8189,
+   "stars": 8634,
    "lang": "Rust",
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
   },
   {
    "name": "EL4CTEO/fast-anything",
    "url": "https://github.com/EL4CTEO/fast-anything",
-   "stars": 6520,
+   "stars": 6563,
    "lang": "Rust",
    "desc": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#"
   },
   {
    "name": "alesha-pro/llm.asm",
    "url": "https://github.com/alesha-pro/llm.asm",
-   "stars": 5897,
+   "stars": 5950,
    "lang": "Assembly",
    "desc": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-re"
   },
   {
    "name": "nexu-io/opengame",
    "url": "https://github.com/nexu-io/opengame",
-   "stars": 5548,
+   "stars": 5592,
    "lang": "TypeScript",
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat"
   },
   {
    "name": "DeadInternetStudios/100x-engineer-skill",
    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-   "stars": 4325,
+   "stars": 4388,
    "lang": "JavaScript",
    "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code"
   },
   {
    "name": "pierridotite/mobile-agent-testers",
    "url": "https://github.com/pierridotite/mobile-agent-testers",
-   "stars": 3538,
+   "stars": 3571,
    "lang": "Python",
    "desc": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bu"
   },
   {
    "name": "opensetlabs/openset-llm",
    "url": "https://github.com/opensetlabs/openset-llm",
-   "stars": 3446,
+   "stars": 3461,
    "lang": "Python",
    "desc": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server."
   },
   {
    "name": "sybil-solutions/inference-optimisation-skill",
    "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
-   "stars": 3232,
+   "stars": 3237,
    "lang": "Python",
    "desc": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization"
   },
   {
    "name": "agentes-chat/agentes-chat",
    "url": "https://github.com/agentes-chat/agentes-chat",
-   "stars": 2206,
+   "stars": 2207,
    "lang": "TypeScript",
    "desc": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and "
   },
   {
+   "name": "microsoft/FreeHand",
+   "url": "https://github.com/microsoft/FreeHand",
+   "stars": 2027,
+   "lang": "Python",
+   "desc": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models i"
+  },
+  {
    "name": "clipy-recorder/clipy",
    "url": "https://github.com/clipy-recorder/clipy",
-   "stars": 1983,
+   "stars": 1990,
    "lang": "Rust",
    "desc": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it."
   },
   {
    "name": "fengyiqicoder/awesome-fable-5.2",
    "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
-   "stars": 1940,
+   "stars": 1944,
    "lang": null,
    "desc": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 286 live works (every link checked) + 165 video demos, each with a GIF preview and creator credit. Updated daily"
   },
   {
-   "name": "microsoft/FreeHand",
-   "url": "https://github.com/microsoft/FreeHand",
-   "stars": 1834,
-   "lang": "Python",
-   "desc": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models i"
-  },
-  {
    "name": "sous-labs/songe",
    "url": "https://github.com/sous-labs/songe",
-   "stars": 1271,
+   "stars": 1272,
    "lang": "Python",
    "desc": "A training engine for your local model, using your idle compute"
   },
   {
    "name": "alexeyw/lot-map",
    "url": "https://github.com/alexeyw/lot-map",
-   "stars": 1253,
+   "stars": 1254,
    "lang": "TypeScript",
    "desc": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages."
   },
   {
    "name": "Dodaios/ste80-humanizer",
    "url": "https://github.com/Dodaios/ste80-humanizer",
-   "stars": 1236,
+   "stars": 1241,
    "lang": "Python",
    "desc": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared."
   },
   {
    "name": "mankidev/antialgorithm",
    "url": "https://github.com/mankidev/antialgorithm",
-   "stars": 1235,
+   "stars": 1238,
    "lang": "Python",
    "desc": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI."
   },
   {
    "name": "dabingfy-dot/solo-to-team-skills",
    "url": "https://github.com/dabingfy-dot/solo-to-team-skills",
-   "stars": 1180,
+   "stars": 1181,
    "lang": "HTML",
    "desc": "Human-led MAS toolkit: 16 roles, 6 group templates, four platform bundles, evidence-based review and handoff. 一人成队：一个人统筹多智能体协作。"
   },
   {
-   "name": "erkamyaman/safe-anything",
-   "url": "https://github.com/erkamyaman/safe-anything",
-   "stars": 1010,
-   "lang": "Rust",
-   "desc": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rus"
-  },
-  {
    "name": "openartifactsai/open-artifacts",
    "url": "https://github.com/openartifactsai/open-artifacts",
-   "stars": 1008,
+   "stars": 1013,
    "lang": "TypeScript",
    "desc": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion."
   },
   {
+   "name": "erkamyaman/safe-anything",
+   "url": "https://github.com/erkamyaman/safe-anything",
+   "stars": 1013,
+   "lang": "Rust",
+   "desc": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rus"
+  },
+  {
    "name": "boringmarketer/boring-marketing-skills",
    "url": "https://github.com/boringmarketer/boring-marketing-skills",
-   "stars": 973,
+   "stars": 976,
    "lang": "Python",
    "desc": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT."
   }
  ],
- "updated": "2026-12-05T07:38:33.784817+00:00"
+ "updated": "2026-12-05T12:34:04.061499+00:00"
 }
